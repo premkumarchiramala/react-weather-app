@@ -1,5 +1,5 @@
 import { useState } from "react";
-import "../styles/Search.css";
+import "../styles/search.css";
 
 function SearchBox({ onSearch }) {
   const [city, setCity] = useState("");
