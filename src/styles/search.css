@@ -1,0 +1,21 @@
+.search-box {
+  margin: 20px 0;
+}
+
+.search-box input {
+  padding: 12px;
+  width: 250px;
+  border: none;
+  outline: none;
+  border-radius: 8px;
+}
+
+.search-box button {
+  padding: 12px 20px;
+  margin-left: 10px;
+  border: none;
+  background: blue;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}

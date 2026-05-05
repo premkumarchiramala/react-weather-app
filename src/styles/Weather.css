@@ -1,0 +1,19 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #74ebd5, #9face6);
+}
+
+.weather-container {
+  text-align: center;
+  padding: 40px;
+}
+
+h1 {
+  color: white;
+}
+
+.error {
+  color: red;
+  margin-top: 20px;
+}
